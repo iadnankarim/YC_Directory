@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "Sentry": {
+      "url": "https://mcp.sentry.dev/mcp/js-mastery-eic/javascript-nextjs",
+      "type": "http"
+    }
+  }
+}
